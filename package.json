@@ -1,10 +1,22 @@
 {
-  "name": "static-html-page",
-  "version": "1.0.0",
-  "description": "Simple static html page for testing Amplify static site deployments",
-  "main": "index.js",
+  "name": "access-logs-demo",
+  "version": "0.1.0",
+  "private": true,
   "scripts": {
-    "build": "echo \"This is a static html page - no build!\""
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
   },
-  "license": "ISC"
+  "dependencies": {
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
 }
